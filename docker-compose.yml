@@ -1,0 +1,7 @@
+services:
+  ar-concept-cards:
+    build: .
+    container_name: ar-concept-cards
+    ports:
+      - "8080:80"
+    restart: unless-stopped
